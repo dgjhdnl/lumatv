@@ -1,0 +1,6 @@
+{
+  "name": "LumaTV — Android TV Backlight Control",
+  "description": "Backlight brightness controller, Singer TV hidden picture menu guide, ADB Wi-Fi script generator, and sideloadable Android TV companion app builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
